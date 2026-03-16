@@ -1,0 +1,19 @@
+body {
+    background-color: green;
+}
+.red {
+    background-color: red;
+}
+.grande {
+    font-size: 80px;
+}
+#name {
+    width: 500px;
+}
+.select {
+    background-color: blue;
+    margin: 40px;
+}
+.select:hover {
+    background-color: yellow;
+}
